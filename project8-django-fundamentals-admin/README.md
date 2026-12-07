@@ -85,3 +85,7 @@ python manage.py test
 ```
 
 Screenshot checklist: Admin Devices list with Add and Change actions; seeded dashboard totals; inventory search and status/type filters; the Add Device link opening the Admin form; first and second seed command output; passing tests.
+
+## Screenshot evidence
+
+The generated [NetPulse evidence PDF](evidence/netpulse-evidence.pdf) includes the seeded dashboard, complete inventory, and a combined Switch/Offline filter result. Individual captures are available in [evidence/](evidence/).
