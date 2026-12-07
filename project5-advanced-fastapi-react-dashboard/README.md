@@ -2,6 +2,10 @@
 
 NetPulse is a FastAPI and SQLite device inventory with a React dashboard. Device status is stored inventory data, not an active network probe.
 
+## Dashboard
+
+![NetPulse dashboard showing the seeded device inventory](dashboard.png)
+
 ## Run locally
 
 From the project root on Linux or macOS:
