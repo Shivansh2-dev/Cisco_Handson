@@ -53,6 +53,13 @@ including any changes made since that backup:
 SQLite's query plan for the left join used an automatic covering index on
 `alerts.device_id`; latest alerts scanned the table and used a temporary sort.
 No permanent index was added for the small demo dataset.
+
+## Hands-on 7 evidence
+
+- [Analytics dashboard](evidence/NetPulse_HO7_Dashboard.png)
+- [Swagger analytics response](evidence/NetPulse_HO7_Swagger.png)
+- [Passing pytest run](evidence/NetPulse_HO7_Pytest.png)
+
 # NetPulse
 
 NetPulse is a FastAPI, SQLite and React TypeScript device inventory dashboard.
